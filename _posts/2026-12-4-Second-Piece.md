@@ -1,6 +1,6 @@
 ---
 layout: post
-title: First Project Piece
+title: Second Project Piece
 subtitle: 2/3 Sharkboy Costume
 cover-img: /assets/img/Hayes Hall.jpeg
 thumbnail-img: /assets/img/glowing-shark.jpeg
