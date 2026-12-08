@@ -7,7 +7,9 @@ thumbnail-img: /assets/img/glowing-shark.jpeg
 share-img: /assets/img/Hayes Hall.jpeg
 ---
 
-Here is my 
+I present you my second piece for my project! Here I reused the jaw fabric from my costume this Halloween and sewed it to this gray shirt.
+In this piece I am using a buzzer, light sensor, and two red LEDs. With the LilyPad Arduino, I incorporated the code that I used for the Jammin' assignment and changed the notes to play the Dream song from the Sharkboy and Lavagirl movie. I also coded it in a way that the lights are
+flickering with the song. Lastly, I coded the light sensor the same way as I did in the ghost detection where when the surrounding is dark, the LEDs light up vice versa. 
 
 ## Tips
 
