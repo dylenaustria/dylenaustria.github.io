@@ -8,7 +8,7 @@ share-img: /assets/img/Hayes Hall.jpeg
 ---
 
 My final piece is now done!! Here I have made a wearable mask that has LEDs on the sides so that when we snap on the mask, it completes the
-circuit therefore turning on the LEDs.
+circuit therefore turning on the LEDs. What I need to do now is just to make the straps for the connection of the conductive threads and insulate with leftover felt and decorative it some more to make it more Shark themed.
 
 ## Tips
 
