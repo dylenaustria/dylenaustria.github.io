@@ -6,8 +6,12 @@ cover-img: /assets/img/Hayes Hall.jpeg
 thumbnail-img: /assets/img/glowing-shark.jpeg
 share-img: /assets/img/Hayes Hall.jpeg
 ---
+## Welcome Back!!
 
-Before you proceed, I must notify you that I was not able to show a working alligator prototypes and 2+ stages of the piece, due to my batteries being depleted. So after working on the paper prototypes, this is now the first piece of my project. This is called the Shark Plushy.
+My first piece is now complete. I present you a shark plushy and the name of the shark is Byte. He’s soft, he’s felt, and his gills literally light up. Byte won't take a chunk out of your leg, just a tiny nibble out of your battery supply. When the snaps connect on the fins, LEDs will turn on
+
+
+## Tips
 
 1. A tip to my past self is to check my my batteries still have juice in them.
 
