@@ -7,8 +7,12 @@ thumbnail-img: /assets/img/glowing-shark.jpeg
 share-img: /assets/img/Hayes Hall.jpeg
 ---
 
-My final piece is now done!! Here I have made a wearable mask that has LEDs on the sides so that when we snap on the mask, it completes the
-circuit therefore turning on the LEDs. What I need to do now is just to make the straps for the connection of the conductive threads and insulate with leftover felt and decorative it some more to make it more Shark themed.
+## Greetings everyone!
+
+20/20 vision, 100% shark. Jawgles are built for high-stakes deep-sea exploration or late-night snack runs.
+
+My final piece is now done!! For this piece I named it Jawgles, which is another wearable device to accompany my Chomp Shirt and to complete the full Sharkboy outfit. Jawgles use the same simple switch circuit as Byte. The LEDs light up when the snaps connect, and you can turn them off with the switch on the battery holder. Here I added some decorative embroidery to make the goggles make more shark themed. 
+
 
 ![mask1](https://dylenaustria.github.io/assets/img/fmask.jpeg)
 ![mask2](https://dylenaustria.github.io/assets/img/zmask.jpeg)
